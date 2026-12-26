@@ -1,0 +1,129 @@
+{
+  "seed": 42,
+  "data": {
+    "val_size": 6000
+  },
+  "autoencoders": {
+    "kinds": [
+      "vanilla",
+      "conv",
+      "denoising",
+      "vae",
+      "contractive",
+      "aae"
+    ],
+    "latent_dims": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "epochs": 25,
+    "batch_size": 256,
+    "lr": 0.001,
+    "denoise_sigma": 0.3,
+    "vae_beta": 1.0,
+    "cae_lambda": 0.1,
+    "aae_disc_lr": 0.0005,
+    "aae_adv_weight": 0.1
+  },
+  "classifier": {
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.001,
+    "encoder_lr": 0.0003,
+    "head_hidden": 256,
+    "dropout": 0.3,
+    "weight_decay": 0.0001
+  },
+  "main_latent": 64,
+  "semi": {
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      1.0
+    ],
+    "steps": 1500,
+    "batch_size": 128,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "multitask": {
+    "alphas": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "betas": [
+      0.5,
+      1.0
+    ],
+    "steps": 4000,
+    "eval_every": 250,
+    "batch_size": 256
+  },
+  "anomaly": {
+    "holdout_classes": [
+      1,
+      5,
+      8
+    ],
+    "kinds": [
+      "vanilla",
+      "conv",
+      "vae"
+    ],
+    "latent": 32,
+    "epochs": 20,
+    "percentile": 95
+  },
+  "ablation": {
+    "noise_sigmas": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "vae_betas": [
+      0.1,
+      1.0,
+      4.0
+    ],
+    "cae_lambdas": [
+      0.01,
+      0.1,
+      1.0
+    ]
+  },
+  "quick": {
+    "n_train": 1500,
+    "n_val": 300,
+    "n_test": 500,
+    "ae_epochs": 1,
+    "clf_epochs": 1,
+    "latent_dims": [
+      16,
+      32
+    ],
+    "main_latent": 32,
+    "semi_steps": 40,
+    "semi_fractions": [
+      0.1,
+      1.0
+    ],
+    "anomaly_epochs": 1,
+    "tsne_points": 300,
+    "mt_steps": 40,
+    "mt_eval_every": 20,
+    "semi_seeds": [
+      0
+    ],
+    "holdout_classes": [
+      5
+    ]
+  }
+}

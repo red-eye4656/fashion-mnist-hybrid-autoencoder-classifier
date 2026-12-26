@@ -1,0 +1,147 @@
+{
+ "raw_pixels": {
+  "linear_probe_acc": 0.83647620677948,
+  "knn_acc": 0.8621904761904762,
+  "silhouette": 0.04628182575106621
+ },
+ "vanilla_d16": {
+  "linear_probe_acc": 0.8073333501815796,
+  "knn_acc": 0.8652380952380953,
+  "silhouette": 0.06944707036018372
+ },
+ "conv_d16": {
+  "linear_probe_acc": 0.8045713901519775,
+  "knn_acc": 0.864,
+  "silhouette": 0.09274038672447205
+ },
+ "denoising_d16": {
+  "linear_probe_acc": 0.7919999957084656,
+  "knn_acc": 0.8496190476190476,
+  "silhouette": 0.09464318305253983
+ },
+ "vae_d16": {
+  "linear_probe_acc": 0.8094285726547241,
+  "knn_acc": 0.8640952380952381,
+  "silhouette": 0.06714459508657455
+ },
+ "contractive_d16": {
+  "linear_probe_acc": 0.7854285836219788,
+  "knn_acc": 0.8300952380952381,
+  "silhouette": 0.10491739213466644
+ },
+ "aae_d16": {
+  "linear_probe_acc": 0.7912380695343018,
+  "knn_acc": 0.8459047619047619,
+  "silhouette": 0.0782555341720581
+ },
+ "pca_d16": {
+  "linear_probe_acc": 0.789904773235321,
+  "knn_acc": 0.8486666666666667,
+  "silhouette": 0.081935353577137
+ },
+ "vanilla_d32": {
+  "linear_probe_acc": 0.8219047784805298,
+  "knn_acc": 0.8689523809523809,
+  "silhouette": 0.06259467452764511
+ },
+ "conv_d32": {
+  "linear_probe_acc": 0.8373333215713501,
+  "knn_acc": 0.8755238095238095,
+  "silhouette": 0.08801183849573135
+ },
+ "denoising_d32": {
+  "linear_probe_acc": 0.8186666369438171,
+  "knn_acc": 0.862,
+  "silhouette": 0.08424553275108337
+ },
+ "vae_d32": {
+  "linear_probe_acc": 0.8342856764793396,
+  "knn_acc": 0.8767619047619047,
+  "silhouette": 0.05455738678574562
+ },
+ "contractive_d32": {
+  "linear_probe_acc": 0.8047618865966797,
+  "knn_acc": 0.8534285714285714,
+  "silhouette": 0.09340967237949371
+ },
+ "aae_d32": {
+  "linear_probe_acc": 0.8222857117652893,
+  "knn_acc": 0.8682857142857143,
+  "silhouette": 0.052939556539058685
+ },
+ "pca_d32": {
+  "linear_probe_acc": 0.8162857294082642,
+  "knn_acc": 0.8608571428571429,
+  "silhouette": 0.07047098129987717
+ },
+ "vanilla_d64": {
+  "linear_probe_acc": 0.8418095111846924,
+  "knn_acc": 0.8718095238095238,
+  "silhouette": 0.06558266282081604
+ },
+ "conv_d64": {
+  "linear_probe_acc": 0.8531428575515747,
+  "knn_acc": 0.88,
+  "silhouette": 0.07670807093381882
+ },
+ "denoising_d64": {
+  "linear_probe_acc": 0.8408571481704712,
+  "knn_acc": 0.8651428571428571,
+  "silhouette": 0.073227658867836
+ },
+ "vae_d64": {
+  "linear_probe_acc": 0.8440952301025391,
+  "knn_acc": 0.8586666666666667,
+  "silhouette": 0.05218185856938362
+ },
+ "contractive_d64": {
+  "linear_probe_acc": 0.8358095288276672,
+  "knn_acc": 0.8680952380952381,
+  "silhouette": 0.07571224123239517
+ },
+ "aae_d64": {
+  "linear_probe_acc": 0.8518095016479492,
+  "knn_acc": 0.8777142857142857,
+  "silhouette": 0.06786729395389557
+ },
+ "pca_d64": {
+  "linear_probe_acc": 0.83647620677948,
+  "knn_acc": 0.8654285714285714,
+  "silhouette": 0.06133811175823212
+ },
+ "vanilla_d128": {
+  "linear_probe_acc": 0.8519999980926514,
+  "knn_acc": 0.8767619047619047,
+  "silhouette": 0.0651114284992218
+ },
+ "conv_d128": {
+  "linear_probe_acc": 0.8596190214157104,
+  "knn_acc": 0.882,
+  "silhouette": 0.06126580759882927
+ },
+ "denoising_d128": {
+  "linear_probe_acc": 0.8518095016479492,
+  "knn_acc": 0.8691428571428571,
+  "silhouette": 0.05731627345085144
+ },
+ "vae_d128": {
+  "linear_probe_acc": 0.86685711145401,
+  "knn_acc": 0.8535238095238096,
+  "silhouette": 0.053061120212078094
+ },
+ "contractive_d128": {
+  "linear_probe_acc": 0.8520952463150024,
+  "knn_acc": 0.8734285714285714,
+  "silhouette": 0.0757846012711525
+ },
+ "aae_d128": {
+  "linear_probe_acc": 0.8550475835800171,
+  "knn_acc": 0.8770476190476191,
+  "silhouette": 0.06202070415019989
+ },
+ "pca_d128": {
+  "linear_probe_acc": 0.8467618823051453,
+  "knn_acc": 0.8594285714285714,
+  "silhouette": 0.05430024862289429
+ }
+}
